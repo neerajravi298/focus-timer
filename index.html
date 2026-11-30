@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Focus Timer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="timer-card">
+    <header class="card-header">
+      <span id="mode-badge" class="mode-badge">FOCUS SESSION</span>
+      <h1>Focus Timer</h1>
+      <p class="subtitle">Stay locked in for 25 minutes, then take a breather.</p>
+    </header>
+
+    <div class="mode-switch" role="group" aria-label="Timer modes">
+      <button type="button" id="focus-mode-btn" class="mode-btn active">Focus (25m)</button>
+      <button type="button" id="break-mode-btn" class="mode-btn">Break (5m)</button>
+    </div>
+
+    <div class="clock-ring">
+      <div class="clock-inner">
+        <div id="time-display" class="time-display" aria-live="polite">25:00</div>
+        <div id="status-text" class="status-text">Ready to start</div>
+      </div>
+    </div>
+
+    <div class="controls">
+      <button type="button" id="start-pause-btn" class="btn btn-primary">Start</button>
+      <button type="button" id="reset-btn" class="btn btn-secondary">Reset</button>
+    </div>
+
+    <footer class="stats-bar">
+      <div class="stat">
+        <span class="stat-label">Completed Focus Sessions</span>
+        <strong id="session-count" class="stat-value">0</strong>
+      </div>
+      <button type="button" id="clear-stats-btn" class="link-btn">Clear Count</button>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
